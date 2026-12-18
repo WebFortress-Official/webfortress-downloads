@@ -4,16 +4,17 @@
   "mac_intel": "https://github.com/WebFortress-Official/webfortress-downloads/releases/latest/download/WebFortress-mac-intel.zip",
   "minima": "0.1.1",
   "notas": [
-    "Versão oficial: instruções de instalação atualizadas, sem selo de teste."
+    "Segundo fator no login (aplicativo autenticador), opcional por pessoa ou obrigatório para a equipe.",
+    "Proteção extra: o programa só atende pelos endereços dele."
   ],
-  "sha256_linux": "d5c383943f391e7f5a5bbd9b42decb053d24a416cf9821966504c1605eaaf637",
-  "sha256_mac_apple": "50209a1febacf1dc123612f3b857d390a7e312587686181bab75d6280195e511",
-  "sha256_mac_intel": "cad2e670a21f094a3d46705bfb024de68411361585b5f5c2aa628e4fc435da22",
-  "sha256_windows": "90e3aa596682067843f1365184b9a74068d310890d6ca32425f9c7984b7fb016",
-  "sha512_linux": "fa15c0b84ecba5fcf84ba11778d93773c79f9a5bfd1dbdb70b10cf8b3ffec1adfccdd51dbf86cc3a92e345bc410831eb7cbc9fbcd66a293d4feccf7841194b6b",
-  "sha512_mac_apple": "aaa86492490d8a92300ad91cc5a2af2f1ac8d886b50006069c33ff028f8adef6238ff425ba550913fb1c52619350e7ea95ff2f64db28559070e9cc26e264df42",
-  "sha512_mac_intel": "3d74359bf8a3ebdd7f091b90f620d9e5458d021af065e7c29bd3da00b6dd00314ee76defdf3d5930d0c1ad668a6f09018efc390ad57db73b4cfdab574295d409",
-  "sha512_windows": "22d12ab173b35fc634496c8fecad4ad5d1e36b67239fa218c10d1654b51f7367edf0b105904f28bbf965da0cda26a9145406c1c389261aa79ef8db4b4d300c8f",
-  "ultima": "0.1.65",
+  "sha256_linux": "82a3a54ccb7ebab0dd6b609b76550b9b08dce21d004ab3892b791eedd6f38389",
+  "sha256_mac_apple": "3a29397bbaf553da1c4bd885f0c723ae5a35b2578b73f074a4bac1503142b720",
+  "sha256_mac_intel": "87cdad953a7c795e30103b877ac9e6c22f43c74929d41916a0578d6ead5a3988",
+  "sha256_windows": "109ab5ad4e5d754a330ecef821a9bd3a612db1a064c12fdb22040551f8b0556a",
+  "sha512_linux": "51be89c86a56b8318474037393074c1f4ba9f310d2745a335dd9df23391e9adbbb52381beb8b4beacb2b373ad12db5dfd6e5aca157ba8f66bf8dfc0a9677332e",
+  "sha512_mac_apple": "a6c934d7fc04be91e8077e3b2d4a28e8e04ba9d062ecd6630f0fc841bbb473f44b944f71f5f3ff0f561504259c679a48e81f6b195b05f4b6000c7b059b6d51dd",
+  "sha512_mac_intel": "2e8d9d439bf89c74c02789f3b4be617ebff69b346176bc5fc81daf51c0dd246bb6809cfb4d746a195913efde2754f559c36cd4bb86cc952fb66612832d9de20e",
+  "sha512_windows": "e44c876050dd1d0d3920a98779abca0bea91c42e8d01c2e196403fb84425f1da620b85e03b849664aea198a054da6bf5c7c7607a7fc0008386a125217c7f0438",
+  "ultima": "0.1.66",
   "windows": "https://github.com/WebFortress-Official/webfortress-downloads/releases/latest/download/WebFortress-windows.zip"
 }
