@@ -1,0 +1,18 @@
+{
+  "linux": "https://github.com/Ricardo071106/webfortress-downloads/releases/latest/download/WebFortress-linux.tar.gz",
+  "mac_apple": "https://github.com/Ricardo071106/webfortress-downloads/releases/latest/download/WebFortress-mac-apple.zip",
+  "mac_intel": "https://github.com/Ricardo071106/webfortress-downloads/releases/latest/download/WebFortress-mac-intel.zip",
+  "minima": "0.1.1",
+  "notas": [
+    "Dados da empresa cifrados no disco: cada pessoa destranca com a própria senha, e o código de recuperação entra sozinho.",
+    "HTTPS no modo servidor: acesso pela rede da empresa sempre cifrado.",
+    "Atualizações assinadas: o programa confere a versão nova antes de mostrar o arquivo.",
+    "Novos ícones com a nova logo."
+  ],
+  "sha256_linux": "40d5b23856c805492e5b9169e379ab1331eb19773eaf9e89e069e5e3c13f6fc0",
+  "sha256_mac_apple": "d8905d8159bc51c6cc9be055128b7b1d808581dcd5a934f40575389b59948682",
+  "sha256_mac_intel": "fba23f25b91d401724105d5ec7373be2f6bece259e7c5a953dfc1f333430764e",
+  "sha256_windows": "030cd2fe2b9663ec6059e373dab8c5798ac4ae50d004b3f81d7b3ab1dc7e05c8",
+  "ultima": "0.1.63",
+  "windows": "https://github.com/Ricardo071106/webfortress-downloads/releases/latest/download/WebFortress-windows.zip"
+}
