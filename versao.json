@@ -4,16 +4,17 @@
   "mac_intel": "https://github.com/WebFortress-Official/webfortress-downloads/releases/latest/download/WebFortress-mac-intel.zip",
   "minima": "0.1.1",
   "notas": [
-    "Corrige aviso falso de 'sem contato com o servidor central há mais de 7 dias' ao abrir o programa depois de um tempo parado: o contato com o central agora acontece logo após o login."
+    "Atualizar agora instala sozinho: baixa a versão mais recente, confere a assinatura, troca a versão antiga (que é apagada) e reabre o programa. Nada fica em Downloads.",
+    "Corrige a atualização que às vezes trazia uma versão que não era a mais recente."
   ],
-  "sha256_linux": "5ee256220edcd14496d250294a712fca3e988b9115d0c3eff3534475505a84b1",
-  "sha256_mac_apple": "b104adee3c1baaf85389cad05169586d87081d5bbb48833fcd35a907a8f713c5",
-  "sha256_mac_intel": "c645eb05ebb7e7267c4bf571a8dde54fcf65524af067b7197f1639bf2aaab778",
-  "sha256_windows": "972eef07cb8878187f4e20d32c3b9aae210242928f002afca1765dcca78f7430",
-  "sha512_linux": "999c7666af767232ade0f72af8338edaae7dfcd17f9d8bd00b6f12050d98f4b225cdf81f92cdd1934cee1b4c2f7caae9dc6f7d02581921e37860fe7a23f8802d",
-  "sha512_mac_apple": "fba6b805972ef217e6a0153ce457bf391553538bbd68cfd3f8d0c692044fc9e2be9c35eee97cf3c8d85c728f355b352d84219e7ebcb72f20bf25c6fcff717baf",
-  "sha512_mac_intel": "a5da7ef3ff1624bd514ae8fec06970b5a3da88259bdf512a31e61bbae0d8e775d198eb99cf623d5ed567a93f485b94bd5ca429b9c1066480f32e6f129fd3333e",
-  "sha512_windows": "1c38270d07ff510b01d5e819ca89b9c392916f5c2013c855dc09b47eac95e9342c4778890c47b3f201006637be517c8689eaea6c0d0d4c92cfd55afc39317b76",
-  "ultima": "0.1.68",
+  "sha256_linux": "2ec05b9ed9b9f8f2e3e6498cbeb1297dcfee30a5d924b5c456ec332ec88e4a41",
+  "sha256_mac_apple": "082901d06a23837df2b7d99ac0f1e92809ca66486a2fb4464c166ffd24b96fed",
+  "sha256_mac_intel": "c802243a036b337cfc6fc269d39ebed108fe3750279cc5b3577ea5f013cc7c6d",
+  "sha256_windows": "b4a48f1ce6cc0aafa51d4ba3fba43564015829ec57dd74345cfd5230b970e680",
+  "sha512_linux": "34dbd77fff62f9df04dbd6bd66fa8842e5cd56db19a2c4afe9192e1095e1a6bb3eb16e50b6ea99961b8aceaad6e5754b03f8aa25a9e61b11d58917a92c285108",
+  "sha512_mac_apple": "245420699f0dc589a0a4d6aa9e4db1ec8a397574dbce5cb46004321197ded199cc647189cebcca6b5a8dddaf7335cb869f85431f29237b3ce41badef0194784d",
+  "sha512_mac_intel": "58504267c7848e3b5a1a6586b34c4c4035b2a14fb0434622996ec4220aa28fd42cc31e76fe62e297c2350f32b7276876efaac93556b27cc37658c23d280c5bc5",
+  "sha512_windows": "093195074205768d7e589db7cb3ea989068bdca769d19fe36488bab0c8da2c5d1ced55c9f984d9ba3548e7bade91aab9578c3c52820a8d34efb2dd8e076f7d81",
+  "ultima": "0.1.69",
   "windows": "https://github.com/WebFortress-Official/webfortress-downloads/releases/latest/download/WebFortress-windows.zip"
 }
